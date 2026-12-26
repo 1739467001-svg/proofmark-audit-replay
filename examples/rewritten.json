@@ -1,0 +1,174 @@
+{
+  "version": "1.0",
+  "duplicateCount": 0,
+  "results": [
+    {
+      "account": "Northline",
+      "decision": "Propose a pilot",
+      "reason": "Sample decision for replay.",
+      "cited": {
+        "line": 4,
+        "quote": "We approved the pilot contract.",
+        "tag": "intent",
+        "why": "Concrete next step · “approved”",
+        "model": "intent",
+        "margin": 3.9
+      },
+      "suggestion": "Propose a pilot",
+      "override": false,
+      "signal": "Next step",
+      "evidence": [
+        {
+          "line": 1,
+          "quote": "Please send a pilot agreement on Friday.",
+          "tag": "intent",
+          "why": "Concrete next step · “send”",
+          "model": "intent",
+          "margin": 11.97
+        },
+        {
+          "line": 4,
+          "quote": "We approved the pilot contract.",
+          "tag": "intent",
+          "why": "Concrete next step · “approved”",
+          "model": "intent",
+          "margin": 3.9
+        }
+      ],
+      "sources": [
+        {
+          "line": 1,
+          "note": "Please send a pilot agreement on Friday."
+        },
+        {
+          "line": 4,
+          "note": "We approved the pilot contract."
+        }
+      ]
+    },
+    {
+      "account": "Cedar Works",
+      "decision": "Propose a pilot",
+      "reason": "Sample decision for replay.",
+      "cited": {
+        "line": 2,
+        "quote": "We spend six hours a week matching invoices.",
+        "tag": "pain",
+        "why": "Model cues · spend, hours, week, invoices",
+        "model": "pain",
+        "margin": 6.24
+      },
+      "suggestion": "Propose a pilot",
+      "override": false,
+      "signal": "Next step",
+      "evidence": [
+        {
+          "line": 2,
+          "quote": "We spend six hours a week matching invoices.",
+          "tag": "pain",
+          "why": "Model cues · spend, hours, week, invoices",
+          "model": "pain",
+          "margin": 6.24
+        },
+        {
+          "line": 6,
+          "quote": "We approved $600 to start a paid pilot.",
+          "tag": "intent",
+          "why": "Concrete next step · “approved”",
+          "model": "intent",
+          "margin": 8.12
+        }
+      ],
+      "sources": [
+        {
+          "line": 2,
+          "note": "We spend six hours a week matching invoices."
+        },
+        {
+          "line": 6,
+          "note": "We approved $600 to start a paid pilot."
+        }
+      ]
+    },
+    {
+      "account": "Fable Labs",
+      "decision": "Hold for now",
+      "reason": "Sample decision for replay.",
+      "cited": {
+        "line": 3,
+        "quote": "The dashboard looks great.",
+        "tag": "praise",
+        "why": "Model cues · dashboard, looks, great",
+        "model": "praise",
+        "margin": 4.52
+      },
+      "suggestion": "Hold for now",
+      "override": false,
+      "signal": "Praise only",
+      "evidence": [
+        {
+          "line": 3,
+          "quote": "The dashboard looks great.",
+          "tag": "praise",
+          "why": "Model cues · dashboard, looks, great",
+          "model": "praise",
+          "margin": 4.52
+        },
+        {
+          "line": 3,
+          "quote": "I love the design.",
+          "tag": "praise",
+          "why": "Model cues · love, design",
+          "model": "praise",
+          "margin": 3.85
+        }
+      ],
+      "sources": [
+        {
+          "line": 3,
+          "note": "The dashboard looks great. I love the design."
+        }
+      ]
+    },
+    {
+      "account": "Goodwell",
+      "decision": "Ask a question",
+      "reason": "Sample decision for replay.",
+      "cited": {
+        "line": 5,
+        "quote": "We copy orders by hand every morning.",
+        "tag": "pain",
+        "why": "Model cues · by, hand, every, morning",
+        "model": "pain",
+        "margin": 6.09
+      },
+      "suggestion": "Ask a question",
+      "override": false,
+      "signal": "Open question",
+      "evidence": [
+        {
+          "line": 5,
+          "quote": "We copy orders by hand every morning.",
+          "tag": "pain",
+          "why": "Model cues · by, hand, every, morning",
+          "model": "pain",
+          "margin": 6.09
+        },
+        {
+          "line": 5,
+          "quote": "Can it import CSV files?",
+          "tag": "ask",
+          "why": "Question, not a commitment",
+          "model": "ask",
+          "margin": 8.81
+        }
+      ],
+      "sources": [
+        {
+          "line": 5,
+          "note": "We copy orders by hand every morning. Can it import CSV files?"
+        }
+      ]
+    }
+  ]
+}

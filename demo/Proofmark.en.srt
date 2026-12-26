@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:07,750
+This quote says security review is pending. But the line it cites asks for a
+contract. Would you trust this brief?
+
+2
+00:00:07,800 --> 00:00:17,450
+Proofmark replays a saved decision in the browser. The quote belongs on line
+four, not line one. I can trace it straight back to the source.
+
+3
+00:00:17,500 --> 00:00:27,800
+Now I change the note and rebuild the entire audit. The file agrees with
+itself. Comparing it to a separate copy of the notes catches the change.
+
+4
+00:00:27,850 --> 00:00:37,000
+That one edit takes us from asking a question to proposing a pilot. A reviewer
+can see exactly why the recommendation changed.
+
+5
+00:00:37,050 --> 00:00:45,700
+Proofmark helps a founder review customer interviews before offering a pilot.
+Here are six synthetic notes from four accounts.
+
+6
+00:00:45,750 --> 00:00:53,100
+One click groups repeat buyers, splits the notes into quotes, and runs a small
+classifier in this tab.
+
+7
+00:00:53,150 --> 00:01:01,100
+Northline has two conflicting signals. The model flags a next step. A separate
+rule catches the word pending.
+
+8
+00:01:01,150 --> 00:01:06,850
+I can inspect the original lines and see where the automatic labels came from.
+
+9
+00:01:06,900 --> 00:01:14,000
+The brief is locked. To challenge the suggestion, I select the security quote
+and choose to hold.
+
+10
+00:01:14,050 --> 00:01:21,900
+My reason is simple. I need security sign-off before booking a meeting. Every
+override stays in the audit file.
+
+11
+00:01:21,950 --> 00:01:29,550
+Cedar Works is different. They have approved six hundred dollars for a paid
+pilot. I choose to propose a trial.
+
+12
+00:01:29,600 --> 00:01:36,000
+Fable Labs loves the dashboard, but has made no commitment. I set that account
+aside.
+
+13
+00:01:36,050 --> 00:01:42,450
+Goodwell copies orders by hand. I want to see that process before promising a
+fix.
+
+14
+00:01:42,500 --> 00:01:50,600
+All four decisions are in. One pilot, one question, two holds. I overruled the
+model once. Nothing was sent.
+
+15
+00:01:50,650 --> 00:02:00,600
+The short brief keeps my reasons and citations. The audit file also includes
+the original notes, labels and alternative suggestions.
+
+16
+00:02:00,650 --> 00:02:11,200
+The replay checks the actual brief I just made, including my override. I can
+also load a downloaded audit and the original interview notes separately.
+
+17
+00:02:11,250 --> 00:02:23,750
+There is no remote model and no sign up. The same checks run from the command
+line. They catch inconsistencies. Only a human can decide whether the source
+itself is trustworthy.
